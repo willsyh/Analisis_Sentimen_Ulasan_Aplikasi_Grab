@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+plotly
+matplotlib
+scikit-learn
+gensim
+joblib
+fastapi
+uvicorn
+torch
